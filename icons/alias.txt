@@ -1,0 +1,1 @@
+alias lotofacil='cd /usr/share/applications/ && ./lotofacil_gui'
