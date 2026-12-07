@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Gerador Lotofacil
+Comment=
+Exec=/usr/share/applications/lotofacil_gui
+Icon=/kodish/icon/lotofacil.png
+Path=
+Terminal=false
+StartupNotify=false
