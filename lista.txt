@@ -1,0 +1,44 @@
+Android MTP                    androidusbservice
+Archcraft                      archcraft
+Android Studio                 astudio 
+Barra Kodish                   barrakodish
+Bazar (loja)                   bazaar
+Bottles                        bottles
+Brave                          brave
+Google Chrome                  chrome
+Database Check                 dbcheck
+Firefox                        firefox
+Gcompris                       gcompris
+Gearlever                      gearlever
+Gforce Now                     geforcenow
+Gerador Lotofacil              geradorlotofacil
+Gparted                        gparted
+Handbrake                      handbrake
+Heroic Laucher                 heroic
+Hydra Laucher                  hydra
+Kodi                           kodi
+Librewolf                      librewolf
+Limpeza de Disco               limpezadedisco
+Limpeza do Kodi C              limpezakodi
+Linuxtoys                      linuxtoys
+Lutris                         lutris
+Menu TV                        menutv
+MPV                            mpv
+Repo Arch BR                   mudandobr
+Nautilus My PC                 nautilusmypc
+Nyaa Laucher                   nyaa
+Pinta                          pinta
+PK Vault (PKM Home)            pkvault
+Proton VPN                     protonvpn
+Radio BR                       radio
+Spotify                        spotify
+Todos Apps  Menu               todosapps
+Atualiza M3U Radio             update-radio
+Atualiza meu Arch / Flathub    update
+Faz Upgrade do Arch            upgrade
+Vivaldi                        vivaldi
+Wine                           wine
+
+=============== Wallpaper =====================================
+Yona                           yona
+yonasl                         yonasl
