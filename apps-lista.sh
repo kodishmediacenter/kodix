@@ -2,3 +2,4 @@ wget https://raw.githubusercontent.com/kodishmediacenter/kodix/refs/heads/main/l
 clear
 echo ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 cat lista.txt
+rm -r lista.txt
